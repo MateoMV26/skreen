@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de producto - Skreen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Orbitron:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a class="logo" href="index.html" aria-label="Skreen - Pantallas de PC - Inicio">
+                <span class="logo-pantalla"><span class="logo-nombre">SKREEN</span><span class="logo-lema">PANTALLAS DE PC</span></span>
+                <span class="logo-pie"></span><span class="logo-base"></span>
+            </a>
+            <button id="burger-menu" class="burger" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="menuPrincipal"><span></span><span></span><span></span></button>
+            <div id="menuPrincipal" class="menu-principal">
+                <nav class="main-nav" aria-label="Navegación principal">
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="catalogo.html" class="activo" aria-current="page">Catálogo</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+                <form class="buscador" action="catalogo.html" method="get" role="search">
+                    <label class="visually-hidden" for="buscador-principal" style="position:absolute;left:-9999px">Buscar monitor</label>
+                    <input id="buscador-principal" type="search" name="q" placeholder="Buscar monitor...">
+                    <button type="submit" aria-label="Buscar"><svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+                </form>
+                <div class="usuario">
+                    <a href="login.html"><svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg> Mi cuenta</a>
+                    <a href="carrito.html"><svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 7H6"/></svg> Carrito</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="detalle-container" aria-labelledby="tit-producto">
+            <div class="detalle-img">
+                <div class="img-box" role="img" aria-label="Imagen de LG UltraGear 27GP850-B">
+                         <img src="../imagenes/monitor01.jpg" alt="">
+                    </div>
+            </div>
+            <div class="detalle-info">
+                <h1 id="tit-producto">LG UltraGear 27GP850-B</h1>
+                <p class="precio-bloque"><span class="precio">329€</span><span class="precio-antes">379€</span><span class="etiqueta-oferta">-13%</span></p>
+                <p>Monitor gaming de 27 pulgadas con resolución QHD y 165 Hz, pensado para jugar con fluidez y trabajar con colores precisos.</p>
+                <h2>Características</h2>
+                <table class="specs-table">
+                    <tr><th scope="row">Marca</th><td>LG</td></tr>
+                    <tr><th scope="row">Tamaño</th><td>27 pulgadas</td></tr>
+                    <tr><th scope="row">Resolución</th><td>2560 × 1440 (QHD)</td></tr>
+                    <tr><th scope="row">Panel</th><td>Nano IPS</td></tr>
+                    <tr><th scope="row">Frecuencia</th><td>165 Hz</td></tr>
+                    <tr><th scope="row">Tiempo de respuesta</th><td>1 ms (GtG)</td></tr>
+                    <tr><th scope="row">Conexiones</th><td>2 × HDMI, 1 × DisplayPort</td></tr>
+                </table>
+                <div class="detalle-botones">
+                    <button id="anadir-carrito" class="btn btn-naranja" type="button">Añadir al carrito</button>
+                    <a class="btn btn-azul" href="catalogo.html">Volver al catálogo</a>
+                </div>
+            </div>
+        </section>
+
+        <aside class="similares" aria-labelledby="tit-similares">
+            <h2 id="tit-similares" class="seccion-titulo">Productos similares</h2>
+            <div class="similares-grid">
+            <article class="producto">
+                <a class="producto-link" href="detalle-producto.html">
+                    <div class="img-box" role="img" aria-label="Imagen de ASUS TUF Gaming VG27AQ">
+                         <img src="../imagenes/monitor03.webp" alt="">
+                    </div>
+                    <h3>ASUS TUF Gaming VG27AQ</h3>
+                    <p class="precio-bloque"><span class="precio">299€</span></p>
+                </a>
+            </article>
+            <article class="producto">
+                <a class="producto-link" href="detalle-producto.html">
+                    <div class="img-box" role="img" aria-label="Imagen de Lenovo Legion Y27q-30">
+                         <img src="../imagenes/monitor05.jpg" alt="">
+                    </div>
+                    <h3>Lenovo Legion Y27q-30</h3>
+                    <p class="precio-bloque"><span class="precio">349€</span></p>
+                </a>
+            </article>
+            <article class="producto">
+                <a class="producto-link" href="detalle-producto.html">
+                    <div class="img-box" role="img" aria-label="Imagen de Dell S2721QS">
+                         <img src="../imagenes/monitor07.jpg" alt="">
+                    </div>
+                    <h3>Dell S2721QS</h3>
+                    <p class="precio-bloque"><span class="precio">289€</span><span class="precio-antes">339€</span><span class="etiqueta-oferta">-15%</span></p>
+                </a>
+            </article>
+            <article class="producto">
+                <a class="producto-link" href="detalle-producto.html">
+                    <div class="img-box" role="img" aria-label="Imagen de BenQ MOBIUZ EX2710Q">
+                         <img src="../imagenes/monitor09.jpg" alt="">
+                    </div>
+                    <h3>BenQ MOBIUZ EX2710Q</h3>
+                    <p class="precio-bloque"><span class="precio">399€</span><span class="precio-antes">449€</span><span class="etiqueta-oferta">-11%</span></p>
+                </a>
+            </article>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <a class="logo" href="index.html" aria-label="Skreen - Pantallas de PC - Inicio">
+                <span class="logo-pantalla"><span class="logo-nombre">SKREEN</span><span class="logo-lema">PANTALLAS DE PC</span></span>
+                <span class="logo-pie"></span><span class="logo-base"></span>
+            </a>
+            <nav class="footer-nav" aria-label="Enlaces del pie de página">
+                <ul>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="quienes-somos.html">¿Quiénes somos?</a></li>
+                    <li><a href="privacidad.html">Política de privacidad</a></li>
+                </ul>
+            </nav>
+            <div class="footer-redes">
+                <a href="https://x.com" aria-label="X">X</a>
+                <a href="https://facebook.com" aria-label="Facebook">f</a>
+                <a href="https://instagram.com" aria-label="Instagram">ig</a>
+            </div>
+        </div>
+        <p class="direccion">Skreen · Pantallas de PC · Av. Schultz, 23 · Gijón, Asturias</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

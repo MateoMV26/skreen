@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Skreen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Orbitron:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a class="logo" href="index.html" aria-label="Skreen - Pantallas de PC - Inicio">
+                <span class="logo-pantalla"><span class="logo-nombre">SKREEN</span><span class="logo-lema">PANTALLAS DE PC</span></span>
+                <span class="logo-pie"></span><span class="logo-base"></span>
+            </a>
+            <button id="burger-menu" class="burger" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="menuPrincipal"><span></span><span></span><span></span></button>
+            <div id="menuPrincipal" class="menu-principal">
+                <nav class="main-nav" aria-label="Navegación principal">
+                    <ul>
+                        <li><a href="index.html" class="activo" aria-current="page">Inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+                <form class="buscador" action="catalogo.html" method="get" role="search">
+                    <label class="visually-hidden" for="buscador-principal" style="position:absolute;left:-9999px">Buscar monitor</label>
+                    <input id="buscador-principal" type="search" name="q" placeholder="Buscar monitor...">
+                    <button type="submit" aria-label="Buscar"><svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+                </form>
+                <div class="usuario">
+                    <a href="login.html"><svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg> Mi cuenta</a>
+                    <a href="carrito.html"><svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 7H6"/></svg> Carrito</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1 class="titulo-pagina">Bienvenido a Skreen</h1>
+            <p class="subtitulo-pagina">Pantallas de PC para trabajar, estudiar y jugar. Descubre nuestros monitores más destacados.</p>
+        </section>
+
+        <section aria-labelledby="destacados">
+            <h2 id="destacados" class="seccion-titulo">Monitores destacados</h2>
+            <div class="productos-grid">
+            <article class="producto">
+                <a class="producto-link" href="detalle-producto.html">
+                    <div class="img-box" role="img" aria-label="Imagen de LG UltraGear 27GP850-B">
+                        <img src="../imagenes/monitor01.jpg" alt="">
+                    </div>
+                    <h3>LG UltraGear 27GP850-B</h3>
+                    <p class="precio-bloque"><span class="precio">329€</span><span class="precio-antes">379€</span><span class="etiqueta-oferta">-13%</span></p>
+                </a>
+            </article>
+            <article class="producto">
+                <a class="producto-link" href="detalle-producto.html">
+                    <div class="img-box" role="img" aria-label="Imagen de Samsung Odyssey G5 32">
+                        <img src="../imagenes/monitor02.jpg" alt="">
+                    </div>
+                    <h3>Samsung Odyssey G5 32"</h3>
+                    <p class="precio-bloque"><span class="precio">279€</span><span class="precio-antes">329€</span><span class="etiqueta-oferta">-15%</span></p>
+                </a>
+            </article>
+            <article class="producto">
+                <a class="producto-link" href="detalle-producto.html">
+                    <div class="img-box" role="img" aria-label="Imagen de MSI Optix G244F">
+                         <img src="../imagenes/monitor04.jpg" alt="">
+                    </div>
+                    <h3>MSI Optix G244F</h3>
+                    <p class="precio-bloque"><span class="precio">159€</span><span class="precio-antes">189€</span><span class="etiqueta-oferta">-16%</span></p>
+                </a>
+            </article>
+            <article class="producto">
+                <a class="producto-link" href="detalle-producto.html">
+                    <div class="img-box" role="img" aria-label="Imagen de AOC 24G2SPU">
+                         <img src="../imagenes/monitor06.jpg" alt="">
+                    </div>
+                    <h3>AOC 24G2SPU</h3>
+                    <p class="precio-bloque"><span class="precio">149€</span></p>
+                </a>
+            </article>
+            <article class="producto">
+                <a class="producto-link" href="detalle-producto.html">
+                    <div class="img-box" role="img" aria-label="Imagen de Dell S2721QS">
+                         <img src="../imagenes/monitor07.jpg" alt="">
+                    </div>
+                    <h3>Dell S2721QS</h3>
+                    <p class="precio-bloque"><span class="precio">289€</span><span class="precio-antes">339€</span><span class="etiqueta-oferta">-15%</span></p>
+                </a>
+            </article>
+            <article class="producto">
+                <a class="producto-link" href="detalle-producto.html">
+                    <div class="img-box" role="img" aria-label="Imagen de Gigabyte M32U">
+                         <img src="../imagenes/monitor08.jpg" alt="">
+                    </div>
+                    <h3>Gigabyte M32U</h3>
+                    <p class="precio-bloque"><span class="precio">599€</span></p>
+                </a>
+            </article>
+            </div>
+        </section>
+
+        <aside class="valoraciones" aria-labelledby="valoraciones">
+            <h2 id="valoraciones" class="seccion-titulo">Valoraciones</h2>
+            <div class="valoraciones-grid">
+                <article class="valoracion">
+                    <div class="valoracion-cabecera">
+                        <div class="avatar" role="img" aria-label="Foto de Carlos M."><img src="../imagenes/icono.jpg" alt=""></div>
+                        <span class="nombre-usuario">Carlos M.</span>
+                    </div>
+                    <p>"Excelente servicio. El monitor llegó perfectamente empaquetado y la imagen es espectacular."</p>
+                    <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                </article>
+                <article class="valoracion">
+                    <div class="valoracion-cabecera">
+                        <div class="avatar" role="img" aria-label="Foto de María G."><img src="../imagenes/icono.jpg" alt=""></div>
+                        <span class="nombre-usuario">María G.</span>
+                    </div>
+                    <p>"Muy buena atención al cliente. Resolvieron todas mis dudas antes de comprar. Recomendado."</p>
+                    <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                </article>
+                <article class="valoracion">
+                    <div class="valoracion-cabecera">
+                        <div class="avatar" role="img" aria-label="Foto de Roberto L."><img src="../imagenes/icono.jpg" alt=""></div>
+                        <span class="nombre-usuario">Roberto L.</span>
+                    </div>
+                    <p>"Precios competitivos y envío rápido. Volveré a comprar mi próxima pantalla aquí."</p>
+                    <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                </article>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <a class="logo" href="index.html" aria-label="Skreen - Pantallas de PC - Inicio">
+                <span class="logo-pantalla"><span class="logo-nombre">SKREEN</span><span class="logo-lema">PANTALLAS DE PC</span></span>
+                <span class="logo-pie"></span><span class="logo-base"></span>
+            </a>
+            <nav class="footer-nav" aria-label="Enlaces del pie de página">
+                <ul>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="quienes-somos.html">¿Quiénes somos?</a></li>
+                    <li><a href="privacidad.html">Política de privacidad</a></li>
+                </ul>
+            </nav>
+            <div class="footer-redes">
+                <a href="https://x.com" aria-label="X">X</a>
+                <a href="https://facebook.com" aria-label="Facebook">f</a>
+                <a href="https://instagram.com" aria-label="Instagram">ig</a>
+            </div>
+        </div>
+        <p class="direccion">Skreen · Pantallas de PC · Av. Schultz, 23 · Gijón, Asturias</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

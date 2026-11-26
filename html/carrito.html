@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - Skreen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Orbitron:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a class="logo" href="index.html" aria-label="Skreen - Pantallas de PC - Inicio">
+                <span class="logo-pantalla"><span class="logo-nombre">SKREEN</span><span class="logo-lema">PANTALLAS DE PC</span></span>
+                <span class="logo-pie"></span><span class="logo-base"></span>
+            </a>
+            <button id="burger-menu" class="burger" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="menuPrincipal"><span></span><span></span><span></span></button>
+            <div id="menuPrincipal" class="menu-principal">
+                <nav class="main-nav" aria-label="Navegación principal">
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+                <form class="buscador" action="catalogo.html" method="get" role="search">
+                    <label class="visually-hidden" for="buscador-principal" style="position:absolute;left:-9999px">Buscar monitor</label>
+                    <input id="buscador-principal" type="search" name="q" placeholder="Buscar monitor...">
+                    <button type="submit" aria-label="Buscar"><svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+                </form>
+                <div class="usuario">
+                    <a href="login.html"><svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg> Mi cuenta</a>
+                    <a href="carrito.html" aria-current="page"><svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 7H6"/></svg> Carrito</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h1 class="titulo-pagina">Mi carrito</h1>
+        <p class="subtitulo-pagina">Revisa tus monitores antes de tramitar el pedido.</p>
+        <div class="contenedor-carrito">
+            <section class="lista-productos" aria-label="Productos en el carrito">
+                <article class="producto-item" data-precio="329">
+                    <div class="img-box" role="img" aria-label="Imagen de LG UltraGear 27GP850-B">
+                         <img src="../imagenes/monitor01.jpg" alt="">
+                    </div>
+                    <p class="producto-nombre">LG UltraGear 27GP850-B</p>
+                    <div class="producto-fila">
+                        <span class="producto-precio">329€</span>
+                        <div class="producto-cantidad">
+                            <button type="button" data-paso="-1" aria-label="Quitar una unidad">−</button>
+                            <input type="number" value="1" min="1" max="99" aria-label="Cantidad de LG UltraGear 27GP850-B">
+                            <button type="button" data-paso="1" aria-label="Añadir una unidad">+</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="producto-item" data-precio="159">
+                    <div class="img-box" role="img" aria-label="Imagen de MSI Optix G244F">
+                         <img src="../imagenes/monitor04.jpg" alt="">
+                    </div>
+                    <p class="producto-nombre">MSI Optix G244F</p>
+                    <div class="producto-fila">
+                        <span class="producto-precio">159€</span>
+                        <div class="producto-cantidad">
+                            <button type="button" data-paso="-1" aria-label="Quitar una unidad">−</button>
+                            <input type="number" value="2" min="1" max="99" aria-label="Cantidad de MSI Optix G244F">
+                            <button type="button" data-paso="1" aria-label="Añadir una unidad">+</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="producto-item" data-precio="149">
+                    <div class="img-box" role="img" aria-label="Imagen de AOC 24G2SPU">
+                         <img src="../imagenes/monitor06.jpg" alt="">
+                    </div>
+                    <p class="producto-nombre">AOC 24G2SPU</p>
+                    <div class="producto-fila">
+                        <span class="producto-precio">149€</span>
+                        <div class="producto-cantidad">
+                            <button type="button" data-paso="-1" aria-label="Quitar una unidad">−</button>
+                            <input type="number" value="1" min="1" max="99" aria-label="Cantidad de AOC 24G2SPU">
+                            <button type="button" data-paso="1" aria-label="Añadir una unidad">+</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="producto-item" data-precio="289">
+                    <div class="img-box" role="img" aria-label="Imagen de Dell S2721QS">
+                         <img src="../imagenes/monitor07.jpg" alt="">
+                    </div>
+                    <p class="producto-nombre">Dell S2721QS</p>
+                    <div class="producto-fila">
+                        <span class="producto-precio">289€</span>
+                        <div class="producto-cantidad">
+                            <button type="button" data-paso="-1" aria-label="Quitar una unidad">−</button>
+                            <input type="number" value="1" min="1" max="99" aria-label="Cantidad de Dell S2721QS">
+                            <button type="button" data-paso="1" aria-label="Añadir una unidad">+</button>
+                        </div>
+                    </div>
+                </article>
+            </section>
+            <aside class="resumen-carrito" aria-labelledby="tit-resumen">
+                <h2 id="tit-resumen">Resumen</h2>
+                <div class="fila-resumen"><span>Subtotal</span><span id="res-subtotal">0,00 €</span></div>
+                <div class="fila-resumen"><span>Envío</span><span id="res-envio">Gratis</span></div>
+                <hr>
+                <div class="fila-resumen total"><span>Total</span><span id="res-total">0,00 €</span></div>
+                <p class="subtitulo-pagina" style="font-size:.85rem;margin:8px 0 0">Envío gratis a partir de 100 €.</p>
+                <button class="btn btn-naranja btn-bloque" type="button">Tramitar pedido</button>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <a class="logo" href="index.html" aria-label="Skreen - Pantallas de PC - Inicio">
+                <span class="logo-pantalla"><span class="logo-nombre">SKREEN</span><span class="logo-lema">PANTALLAS DE PC</span></span>
+                <span class="logo-pie"></span><span class="logo-base"></span>
+            </a>
+            <nav class="footer-nav" aria-label="Enlaces del pie de página">
+                <ul>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="quienes-somos.html">¿Quiénes somos?</a></li>
+                    <li><a href="privacidad.html">Política de privacidad</a></li>
+                </ul>
+            </nav>
+            <div class="footer-redes">
+                <a href="https://x.com" aria-label="X">X</a>
+                <a href="https://facebook.com" aria-label="Facebook">f</a>
+                <a href="https://instagram.com" aria-label="Instagram">ig</a>
+            </div>
+        </div>
+        <p class="direccion">Skreen · Pantallas de PC · Av. Schultz, 23 · Gijón, Asturias</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>
